@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ved Patil — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Space Grotesk', sans-serif; background: #0d0d0d; color: #eee; }
+
+  header {
+    text-align: center; padding: 80px 20px 40px;
+    background: linear-gradient(135deg, #0d0d0d, #1a0a2e);
+    border-bottom: 1px solid #222;
+  }
+  header h1 { font-size: 3.5rem; font-weight: 700; background: linear-gradient(90deg, #00f5c4, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  header p { color: #888; margin-top: 8px; font-size: 0.9rem; letter-spacing: 2px; }
+  .badge { display: inline-block; margin-top: 16px; padding: 6px 18px; border: 1px solid #a855f7; border-radius: 20px; font-size: 0.75rem; color: #a855f7; letter-spacing: 2px; }
+
+  nav { display: flex; justify-content: center; gap: 2rem; padding: 20px; background: #111; border-bottom: 1px solid #222; position: sticky; top: 0; z-index: 10; }
+  nav a { color: #888; text-decoration: none; font-size: 0.85rem; letter-spacing: 1px; transition: color 0.3s; }
+  nav a:hover { color: #00f5c4; }
+
+  section { max-width: 800px; margin: 60px auto; padding: 0 24px; }
+  h2 { font-size: 1.6rem; color: #00f5c4; margin-bottom: 20px; border-left: 3px solid #00f5c4; padding-left: 12px; }
+
+  .about p { color: #aaa; line-height: 1.9; font-size: 1rem; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .skill { background: #1a1a1a; border: 1px solid #333; border-radius: 6px; padding: 8px 18px; font-size: 0.85rem; color: #ccc; transition: border-color 0.3s; }
+  .skill:hover { border-color: #00f5c4; color: #00f5c4; }
+
+  .projects { display: grid; gap: 16px; }
+  .card { background: #111; border: 1px solid #222; border-radius: 8px; padding: 24px; transition: border-color 0.3s, transform 0.3s; }
+  .card:hover { border-color: #a855f7; transform: translateY(-4px); }
+  .card h3 { color: #fff; margin-bottom: 8px; }
+  .card p { color: #888; font-size: 0.9rem; line-height: 1.7; }
+  .card .stack { margin-top: 12px; font-size: 0.75rem; color: #a855f7; letter-spacing: 1px; }
+
+  .id-card { background: #111; border: 1px solid #333; border-radius: 10px; padding: 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .id-card .field label { display: block; font-size: 0.65rem; color: #555; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
+  .id-card .field span { font-size: 1rem; color: #00f5c4; font-weight: 500; }
+
+  .contact { text-align: center; }
+  .contact p { color: #888; margin-bottom: 20px; }
+  .contact a { display: inline-block; margin: 6px; padding: 10px 24px; border: 1px solid #333; border-radius: 6px; color: #ccc; text-decoration: none; font-size: 0.85rem; transition: all 0.3s; }
+  .contact a:hover { border-color: #00f5c4; color: #00f5c4; }
+
+  footer { text-align: center; padding: 30px; border-top: 1px solid #1a1a1a; color: #444; font-size: 0.8rem; margin-top: 60px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ved Patil</h1>
+  <p>DEVELOPER · CREATOR · PROBLEM SOLVER</p>
+  <div class="badge">LARRY PAGE COHORT</div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#id">Identity</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>Hi, I'm <strong style="color:#eee">Ved Patil</strong> — a passionate developer and part of the <strong style="color:#eee">Larry Page Cohort</strong>, inspired by bold, world-changing ideas. I love building clean, efficient software that makes a real difference. I believe in 10x thinking — not settling for small improvements, but reimagining what's possible.</p>
+</section>
+
+
+</section>
+<section id="id">
+  <h2>Identity</h2>
+  <div class="id-card">
+    <div class="field"><label>Full Name</label><span>Ved Patil</span></div>
+    <div class="field"><label>Roll Number</label><span>150096725005</span></div>
+    <div class="field"><label>Cohort</label><span>Larry Page</span></div>
+    <div class="field"><label>Role</label><span>Developer</span></div>
+    <div class="field"><label>Status</label><span style="color:#a855f7">● Active</span></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 style="text-align:center; border:none; padding:0">Get In Touch</h2>
+  <p>Let's build something great together.</p>
+  <a href="https://myaccount.google.com/u/1/?hl=en_GB&utm_source=OGB&utm_medium=act&gar=WzEyMF0">✉ Email</a>
+  <a href="https://mail.google.com/mail/u/1/#inbox" target="_blank">📧 Gmail</a>
+  <a href="https://www.linkedin.com/feed/">💼 LinkedIn</a>
+  <a href="https://github.com/vedpatil1208-art">⚙ GitHub</a>
+</section>
+
+<footer>© 2025 Ved Patil · Roll No: 150096725005 · Larry Page Cohort</footer>
+
+</body>
+</html>
